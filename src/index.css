@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 6%;
+    --foreground: 210 20% 92%;
+
+    --card: 220 18% 10%;
+    --card-foreground: 210 20% 92%;
+
+    --popover: 220 18% 10%;
+    --popover-foreground: 210 20% 92%;
+
+    --primary: 160 80% 45%;
+    --primary-foreground: 220 20% 6%;
+
+    --secondary: 220 16% 16%;
+    --secondary-foreground: 210 20% 80%;
+
+    --muted: 220 14% 14%;
+    --muted-foreground: 215 12% 50%;
+
+    --accent: 270 60% 55%;
+    --accent-foreground: 210 20% 95%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 210 20% 95%;
+
+    --border: 220 16% 18%;
+    --input: 220 16% 18%;
+    --ring: 160 80% 45%;
+
+    --radius: 0.75rem;
+
+    --glow-primary: 160 80% 45%;
+    --glow-accent: 270 60% 55%;
+    --warning: 35 90% 55%;
+    --warning-foreground: 220 20% 6%;
+
+    --sidebar-background: 220 18% 8%;
+    --sidebar-foreground: 210 20% 80%;
+    --sidebar-primary: 160 80% 45%;
+    --sidebar-primary-foreground: 220 20% 6%;
+    --sidebar-accent: 220 16% 14%;
+    --sidebar-accent-foreground: 210 20% 80%;
+    --sidebar-border: 220 16% 18%;
+    --sidebar-ring: 160 80% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+}
+
+@layer utilities {
+  .glow-primary {
+    box-shadow: 0 0 20px hsl(160 80% 45% / 0.25), 0 0 60px hsl(160 80% 45% / 0.1);
+  }
+  .glow-accent {
+    box-shadow: 0 0 20px hsl(270 60% 55% / 0.25), 0 0 60px hsl(270 60% 55% / 0.1);
+  }
+  .text-glow {
+    text-shadow: 0 0 20px hsl(160 80% 45% / 0.5);
+  }
+  .grid-bg {
+    background-image:
+      linear-gradient(hsl(220 16% 18% / 0.5) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(220 16% 18% / 0.5) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}
